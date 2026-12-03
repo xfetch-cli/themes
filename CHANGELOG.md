@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-03
+
+### Repository maintenance
+
+- Expanded `.gitignore` for build residue, Python caches and editor/OS files.
+- Documented that contributions must target the `dev` branch.
+
 ## 2026-11-16
 
 ### Registry fixes
